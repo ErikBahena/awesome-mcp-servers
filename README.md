@@ -235,7 +235,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://framerusercontent.com/images/0Bw7GwbNXUBxOAp9pyM0VPOlphg.png" height="14" /> [Skyvern](https://github.com/Skyvern-AI/skyvern/tree/main/integrations/mcp) - MCP to let Claude or your own LLM control your browser
 - <img src="https://searx.space/favicon.png" height="14" /> [Ihor-Sokoliuk/MCP-SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - A Model Context Protocol Server for [SearXNG](https://docs.searxng.org)
 - <img src="https://pragmar.com/media/static/images/mcp-server-webcrawl/favicon.png" height="14" /> [mcp-server-webcrawl](https://github.com/pragmar/mcp-server-webcrawl) - Advanced search and retrieval for web crawler data. Supports WARC, wget, Katana, SiteOne, and InterroBot crawlers.
-- <img src="https://cdn.simpleicons.org/radar/10B981" height="14" /> [SignalGrid](https://github.com/ErikBahena/signalgrid-mcp) - Remote & stdio MCP server for live ATS jobs & B2B hiring signals (593 companies), fast HTTP-first LLM website-to-Markdown + contacts + AEO audits, and bulk email deliverability verification.
+- [ErikBahena/signalgrid-mcp](https://github.com/ErikBahena/signalgrid-mcp) [![ErikBahena/signalgrid-mcp MCP server](https://glama.ai/mcp/servers/ErikBahena/signalgrid-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ErikBahena/signalgrid-mcp) 🎖️ 📇 ☁️ - Zero-proxy B2B intelligence (9 tools): 360° account dossiers, DNS X-Ray v3 (active CNAME/DKIM vs TXT SaaS/AI stacks), stack & hiring change radar, 7 official ATS APIs (3,527+ live boards), LLM Markdown/AEO audits, and email infra hygiene.
 
 <br />
 
